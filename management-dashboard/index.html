@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Management Dashboard — Hướng dẫn sử dụng | iMED ERP</title>
-  <meta name="description" content="Hướng dẫn sử dụng Management Dashboard cho Sales Manager và BU Manager — lọc pipeline, KPI và biểu đồ team.">
+  <meta name="description" content="Hướng dẫn Management Dashboard cho iMED Sales Manager và iMED Sales Admin — pipeline toàn công ty, KPI và biểu đồ team.">
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,420;14..32,600;14..32,700&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -134,9 +134,9 @@
       <a class="back" href="../index.html">← Tài liệu hướng dẫn iMED ERP</a>
       <h1>Management Dashboard — Hướng dẫn sử dụng</h1>
       <div class="meta">
-        <span><strong>Dành cho:</strong> iMED Sales Manager, iMED BU Manager, iMED Sales Admin</span>
+        <span><strong>Dành cho:</strong> iMED Sales Manager, iMED Sales Admin</span>
         <span><strong>Môi trường:</strong> dev-erp.smartr.co</span>
-        <span><strong>Cập nhật:</strong> 2026-09-28</span>
+        <span><strong>Cập nhật:</strong> 2026-12-02</span>
       </div>
     </header>
 
@@ -158,14 +158,14 @@
       <h2>Mục đích</h2>
       <p><strong>Management Dashboard</strong> giúp lãnh đạo kinh doanh theo dõi <strong>toàn bộ pipeline cơ hội (Opportunity)</strong> của team: tổng số cơ hội, doanh số, phân bổ theo khách hàng, khu vực, nhân viên kinh doanh, thương hiệu và Business Unit.</p>
       <p>Trang gồm hai chế độ xem — <strong>Overview</strong> (tổng quan) và <strong>Detail</strong> (phân tích chi tiết theo trạng thái, giai đoạn bán hàng và người phụ trách).</p>
-      <div class="note"><strong>Lưu ý:</strong> Nhân viên kinh doanh thông thường (<strong>iMED Sales</strong>) không được mở trang này; họ dùng <strong>My Sales Dashboard</strong> để xem pipeline cá nhân.</div>
+      <div class="note"><strong>Lưu ý:</strong> Nhân viên kinh doanh thông thường (<strong>iMED Sales</strong>) không được mở trang này; họ dùng <strong>My Sales Dashboard</strong> để xem pipeline cá nhân. Trưởng BU dùng trang riêng <strong>BU Manager Dashboard</strong> với role dạng <code>{mã BU} BU Manager</code> (vd. <code>BU_NICU BU Manager</code>) — không dùng Management Dashboard.</div>
     </section>
 
     <section id="prerequisites">
       <h2>Trước khi bắt đầu</h2>
       <ul class="checklist">
         <li>Bạn đã đăng nhập ERP</li>
-        <li>Tài khoản có vai trò <strong>iMED Sales Manager</strong>, <strong>iMED BU Manager</strong> hoặc <strong>iMED Sales Admin</strong></li>
+        <li>Tài khoản có vai trò <strong>iMED Sales Manager</strong> hoặc <strong>iMED Sales Admin</strong></li>
         <li>Dữ liệu Opportunity đã được nhập trên hệ thống</li>
       </ul>
     </section>
@@ -206,8 +206,6 @@
         <img src="images/07-apply-filters.png" alt="Nhấn nút Apply sau khi thiết lập bộ lọc" loading="lazy">
         <figcaption>Bước 3 — Nhấn Apply để áp dụng bộ lọc</figcaption>
       </figure>
-      <div class="note"><strong>Lưu ý (BU Manager):</strong> Trường <span class="ui-label">Business Unit</span> bị khóa theo BU của bạn; tab <span class="ui-label">Overview</span> có thể bị ẩn — chỉ xem tab <span class="ui-label">Detail</span>.</div>
-
       <h3>Bước 4: Xem tab Overview</h3>
       <p>Nhấn tab <span class="ui-label">Overview</span> để xem tổng quan team.</p>
       <figure>
@@ -272,8 +270,8 @@
         <thead><tr><th>Vai trò</th><th>Tab</th><th>Phạm vi</th></tr></thead>
         <tbody>
           <tr><td>iMED Sales Manager</td><td>Overview + Detail</td><td>Toàn bộ cơ hội (theo bộ lọc)</td></tr>
-          <tr><td>iMED BU Manager</td><td>Detail</td><td>Chỉ BU được gán từ Position</td></tr>
           <tr><td>iMED Sales Admin</td><td>Overview + Detail</td><td>Toàn bộ cơ hội</td></tr>
+          <tr><td><code>{mã BU} BU Manager</code></td><td>—</td><td>Không truy cập — dùng <strong>BU Manager Dashboard</strong></td></tr>
           <tr><td>iMED Sales</td><td>—</td><td>Không truy cập — dùng My Sales Dashboard</td></tr>
         </tbody>
       </table>
@@ -295,7 +293,7 @@
         <thead><tr><th>Triệu chứng</th><th>Nguyên nhân có thể</th><th>Cách xử lý</th></tr></thead>
         <tbody>
           <tr><td>Không mở được trang</td><td>Thiếu quyền (ví dụ iMED Sales)</td><td>Dùng <strong>My Sales Dashboard</strong> hoặc liên hệ admin</td></tr>
-          <tr><td>Không thấy tab <span class="ui-label">Overview</span></td><td>Đăng nhập với vai trò BU Manager</td><td>Bình thường — chỉ xem tab <span class="ui-label">Detail</span></td></tr>
+          <tr><td>Cần xem theo một BU</td><td>Đang dùng role <code>{mã BU} BU Manager</code></td><td>Mở <strong>BU Manager Dashboard</strong>, không dùng trang này</td></tr>
           <tr><td>Biểu đồ không đổi</td><td>Chưa nhấn <span class="ui-label">Apply</span></td><td>Nhấn Apply và đợi tải xong</td></tr>
           <tr><td>Số liệu = 0</td><td>Bộ lọc quá hẹp</td><td>Nới rộng Closing From/To hoặc bỏ bớt điều kiện</td></tr>
           <tr><td>Không mở rộng biểu đồ</td><td>Lỗi tải dữ liệu</td><td>Nhấn Apply lại hoặc tải lại trang</td></tr>
@@ -304,7 +302,7 @@
     </section>
 
     <footer>
-      Captured: 2026-09-28 (step 5 charts updated) · Environment: dev-erp.smartr.co · Screenshot account: demo@smartr.co
+      Captured: 2026-09-28 · Cập nhật phân quyền: 2026-12-02 · Environment: dev-erp.smartr.co · Screenshot account: demo@smartr.co
     </footer>
     </div>
     </div>
