@@ -123,7 +123,7 @@
       <h1>Service Time — ghi giờ & xử lý sự cố</h1>
       <div class="meta">
         <span><strong>Module:</strong> Service</span>
-        <span><strong>Cập nhật:</strong> 2026-11-27</span>
+        <span><strong>Cập nhật:</strong> 2026-12-02</span>
       </div>
       <p class="guide-nav"><a href="../overview/index.html">Tổng quan</a> · <a href="../roles/index.html">Phân quyền</a> · <a href="../ticket/index.html">Ticket</a> · <a href="../service-job/index.html">Service Job</a></p>
     </header>
@@ -172,7 +172,7 @@
 <section id="outcome">
       <h2>Kết quả mong đợi</h2>
       <ul>
-        <li>Đúng phân vai: Manager — Ticket + Job; Leader — đọc/sửa Ticket (Approver), Job; User — đọc Ticket, tạo/sửa Job được giao (+ Job Status), ghi Service Time.</li>
+        <li>Đúng phân vai: Manager và Leader — toàn quyền Ticket + Job; User — đọc Ticket được giao, tạo/sửa Job được giao (+ Job Status), ghi Service Time.</li>
         <li>Ticket lưu với Customers (≥1), Status, Approver (Leader/Manager) và ít nhất một CSE (User/Leader).</li>
         <li>Mỗi Service Job chọn đúng một Customer thuộc Ticket; Instrument (nếu có) lọc theo Customer trên job.</li>
         <li>Nhiều Service Job cùng trỏ một Ticket; kỹ sư trên từng job chỉ được chọn trong danh sách CSE của Ticket; Schedule hiển thị đúng nhãn theo Job Type; ràng buộc plan với Ticket chỉ áp dụng <strong>Preventive Maintenance</strong>.</li>
@@ -189,7 +189,7 @@
           <tr>
             <td>Service User cần tạo Ticket</td>
             <td>User không tạo/sửa Ticket</td>
-            <td>Nhờ <strong>Service Manager</strong> (hoặc Leader nếu là Approver) tạo/sửa Ticket và danh sách Customers/CSEs</td>
+            <td>Nhờ <strong>Service Manager</strong> hoặc <strong>Service Leader</strong> tạo/sửa Ticket và danh sách Customers/CSEs</td>
           </tr>
           <tr>
             <td>Service User cần job mới</td>
@@ -229,7 +229,7 @@
           <tr>
             <td>Không lưu PM — Plan ngoài Ticket</td>
             <td>Job <strong>Preventive Maintenance</strong> có Plan ngoài <span class="ui-label">Plan Start/End Date</span> của Ticket</td>
-            <td>Điều chỉnh plan trên job hoặc mở rộng ngày plan trên Ticket (Manager/Approver)</td>
+            <td>Điều chỉnh plan trên job hoặc mở rộng ngày plan trên Ticket (Manager hoặc Leader)</td>
           </tr>
           <tr>
             <td>QC/Update lưu được dù deadline ngoài Ticket</td>
@@ -249,13 +249,13 @@
           <tr>
             <td>Không lưu Service Job — Customer</td>
             <td>Customer không thuộc Ticket</td>
-            <td>Chọn Customer nằm trong <span class="ui-label">Customers</span> của Ticket; hoặc nhờ Manager/Approver bổ sung khách hàng trên Ticket</td>
+            <td>Chọn Customer nằm trong <span class="ui-label">Customers</span> của Ticket; hoặc nhờ Manager hoặc Leader bổ sung khách hàng trên Ticket</td>
           </tr>
         </tbody>
       </table>
     </section>
     <footer>
-      Nội dung tách từ hướng dẫn Service · Ảnh: support-ticket-workflow/images · Cập nhật 2026-11-27
+      Nội dung tách từ hướng dẫn Service · Ảnh: support-ticket-workflow/images · Cập nhật 2026-12-02
     </footer>
     </div>
     </div>

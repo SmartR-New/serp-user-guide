@@ -123,7 +123,7 @@
       <h1>Vai trò & phân quyền</h1>
       <div class="meta">
         <span><strong>Module:</strong> Service</span>
-        <span><strong>Cập nhật:</strong> 2026-11-27</span>
+        <span><strong>Cập nhật:</strong> 2026-12-02</span>
       </div>
       <p class="guide-nav"><a href="../overview/index.html">Tổng quan</a> · <a href="../ticket/index.html">Ticket</a> · <a href="../service-job/index.html">Service Job</a> · <a href="../service-time/index.html">Service Time</a></p>
     </header>
@@ -142,45 +142,7 @@
     <div class="content">
 <section id="roles">
       <h2>Vai trò &amp; phân quyền</h2>
-      <p>Phân quyền trên workspace <strong>Support</strong> được áp dụng theo <strong>từng phiếu</strong> (Ticket, Service Job, Service Time), không chỉ theo vai trò đăng nhập. Nếu bạn không thấy nút <span class="ui-label">Save</span> hoặc form ở chế độ chỉ đọc, đó là do bạn không có quyền <strong>sửa</strong> phiếu đó — không phải lỗi trình duyệt.</p>
-      <p>Các cột dưới đây dùng ký hiệu: <strong>Có</strong> = toàn quyền trên loại phiếu đó; <strong>Chỉ xem</strong> = mở form/danh sách nhưng không lưu; <strong>Có điều kiện</strong> = chỉ khi thỏa điều kiện ghi trong ngoặc.</p>
-
-      <h3 id="role-admin">iMED Service Admin — Quản trị vận hành dịch vụ</h3>
-      <p>Giống <strong>Service Manager</strong> trên nghiệp vụ Support (Ticket, Service Job, Service Time, Instrument, Task, Maintenance…), nhưng <strong>không</strong> mở <span class="ui-label">Service Job Report</span> / <span class="ui-label">Service Time Report</span>.</p>
-      <ul>
-        <li><strong>Ticket, Service Job, Service Time, Instrument</strong> — toàn quyền như Manager.</li>
-        <li><strong>Báo cáo</strong> — <strong>Không</strong> (liên kết workspace có thể hiện nhưng hệ thống từ chối khi mở trang).</li>
-      </ul>
-
-      <h3 id="role-manager">iMED Service Manager — Quản lý dịch vụ</h3>
-      <p>Vai trò điều phối: mở phiếu hỗ trợ, gán khách hàng / CSE / người duyệt, giám sát job và báo cáo.</p>
-      <ul>
-        <li><strong>Ticket</strong> — Xem <strong>tất cả</strong>; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> (Customers, Status, Approver, CSEs, …).</li>
-        <li><strong>Service Job</strong> — Xem <strong>tất cả</strong>; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> mọi job (Customer trên job, CSEs, Schedule, Job Type, <span class="ui-label">Job Status</span>, …).</li>
-        <li><strong>Service Time</strong> — Xem <strong>tất cả</strong>; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> mọi bản ghi giờ.</li>
-        <li><strong>Instrument</strong> — Toàn quyền theo cấu hình dịch vụ (tạo/sửa thiết bị nếu được cấp thêm quyền ERP).</li>
-        <li><strong>Báo cáo</strong> — Truy cập <span class="ui-label">Service Job Report</span> và <span class="ui-label">Service Time Report</span> (Report &amp; Dashboard).</li>
-      </ul>
-
-      <h3 id="role-leader">iMED Service Leader — Trưởng nhóm dịch vụ</h3>
-      <p>Vai trò triển khai hiện trường và thường được chọn làm <span class="ui-label">Approver</span> trên Ticket. Leader cũng có thể nằm trong <span class="ui-label">CSEs</span> của ticket.</p>
-      <ul>
-        <li><strong>Ticket</strong> — <strong>Chỉ xem</strong> ticket mà bạn là <span class="ui-label">Approver</span> <em>hoặc</em> có tên trong <span class="ui-label">CSEs</span>. <strong>Sửa / lưu</strong> ticket chỉ khi bạn là <span class="ui-label">Approver</span> trên ticket đó (thêm/bớt Customers, CSEs, đóng ticket, …). <strong>Không</strong> tạo ticket mới, <strong>không</strong> xóa ticket.</li>
-        <li><strong>Service Job</strong> — Xem <strong>tất cả</strong> job; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> mọi job; đổi <span class="ui-label">Job Status</span> trên bất kỳ job nào.</li>
-        <li><strong>Service Time</strong> — Xem <strong>tất cả</strong>; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> mọi bản ghi giờ (kể cả của CSE khác).</li>
-        <li><strong>Instrument</strong> — Toàn quyền theo cấu hình dịch vụ (tương tự Manager).</li>
-        <li><strong>Báo cáo</strong> — Truy cập Service Job Report và Service Time Report.</li>
-      </ul>
-
-      <h3 id="role-user">iMED Service User — Kỹ sư dịch vụ (CSE)</h3>
-      <p>Vai trò thực hiện công việc và ghi giờ. User <strong>không</strong> quản lý nội dung Ticket (khách hàng, approver, danh sách CSE cấp ticket).</p>
-      <ul>
-        <li><strong>Ticket</strong> — <strong>Chỉ xem</strong> ticket có tên bạn trong <span class="ui-label">CSEs</span> (Customers / CSEs hiển thị dạng danh sách, không sửa). <strong>Không</strong> tạo, sửa, xóa ticket.</li>
-        <li><strong>Service Job</strong> — Xem <strong>danh sách tất cả</strong> job. <strong>Tạo</strong> job mới (chọn Ticket đọc được, Customer trong phạm vi ticket, CSEs ⊆ CSEs của ticket). <strong>Sửa / xóa</strong> job chỉ khi bạn nằm trong <span class="ui-label">CSEs</span> của job đó . <strong>Job Status</strong> — đổi Open/Close chỉ trên job bạn được giao (CSE / Secondary CSE); các trường khác vẫn theo quyền sửa job.</li>
-        <li><strong>Service Time</strong> — Xem <strong>tất cả</strong> bản ghi. <strong>Tạo</strong> giờ mới. <strong>Sửa / xóa</strong> chỉ bản ghi mà <span class="ui-label">CSE Name</span> = chính bạn.</li>
-        <li><strong>Instrument</strong> — <strong>Chỉ xem / chọn</strong> trên form (không tạo/sửa master thiết bị).</li>
-        <li><strong>Báo cáo</strong> — <strong>Không</strong> mở Service Job Report / Service Time Report (dù vẫn tạo job và ghi giờ trên form).</li>
-      </ul>
+      <p>Phân quyền trên workspace <strong>Service</strong> được áp dụng theo <strong>từng phiếu</strong> (Ticket, Service Job, Service Time), không chỉ theo vai trò đăng nhập.</p>
 
       <h3 id="roles-matrix">Bảng tóm tắt</h3>
       <table>
@@ -188,8 +150,8 @@
           <tr>
             <th>Đối tượng</th>
             <th>iMED Service Manager</th>
-            <th>iMED Service Admin</th>
             <th>iMED Service Leader</th>
+            <th>iMED Service Admin</th>
             <th>iMED Service User</th>
           </tr>
         </thead>
@@ -198,14 +160,14 @@
             <td><strong>Ticket</strong> — xem</td>
             <td>Tất cả</td>
             <td>Tất cả</td>
-            <td>Có điều kiện (Approver hoặc trong CSEs)</td>
+            <td>Tất cả</td>
             <td>Có điều kiện (trong CSEs)</td>
           </tr>
           <tr>
             <td><strong>Ticket</strong> — tạo / sửa / xóa</td>
             <td>Có / Có / Có</td>
             <td>Có / Có / Có</td>
-            <td>Không / Có điều kiện (chỉ khi Approver) / Không</td>
+            <td>Có / Có / Có</td>
             <td>Không / Không / Không</td>
           </tr>
           <tr>
@@ -260,14 +222,13 @@
           <tr>
             <td><strong>Service Job &amp; Time Report</strong></td>
             <td>Có</td>
-            <td>Không</td>
             <td>Có</td>
+            <td>Không</td>
             <td>Không</td>
           </tr>
         </tbody>
       </table>
 
-      <div class="note"><strong>Gợi ý quy trình:</strong> Manager tạo Ticket (Customers, Approver, CSEs) và có thể tạo job; Leader thường là Approver — sửa ticket khi cần bổ sung khách hàng/CSE — và quản lý mọi job; User đọc ticket được giao, tạo/sửa job của mình, ghi Service Time.</div>
     </section>
 <section id="field-rules">
       <h2>Quy tắc chọn Approver &amp; CSE</h2>
@@ -288,7 +249,7 @@
           <tr>
             <td><span class="ui-label">Customers</span></td>
             <td>Ticket</td>
-            <td>Một hoặc nhiều <strong>Customer</strong> (bắt buộc ≥1). Chỉ Manager hoặc Leader (Approver) sửa được ticket.</td>
+            <td>Một hoặc nhiều <strong>Customer</strong> (bắt buộc ≥1). Manager hoặc Leader (toàn quyền Ticket) sửa được danh sách trên ticket.</td>
           </tr>
           <tr>
             <td><span class="ui-label">Customer</span></td>
@@ -307,10 +268,9 @@
           </tr>
         </tbody>
       </table>
-      <div class="note"><strong>Gợi ý tài khoản demo:</strong> Service Leader <code>demo9@smartr.co</code>, Service Manager <code>demo10@smartr.co</code>, Service User <code>demo8@smartr.co</code> — mật khẩu chung trên dev-erp.</div>
     </section>
     <footer>
-      Nội dung tách từ hướng dẫn Service · Ảnh: support-ticket-workflow/images · Cập nhật 2026-11-27
+      Nội dung tách từ hướng dẫn Service · Ảnh: support-ticket-workflow/images · Cập nhật 2026-12-02 (Ticket: Leader = Manager)
     </footer>
     </div>
     </div>

@@ -122,7 +122,7 @@
       <div class="meta">
         <span><strong>Dành cho:</strong> iMED Service User / Service Leader / Service Manager</span>
         <span><strong>Môi trường:</strong> dev-erp.smartr.co</span>
-        <span><strong>Cập nhật:</strong> 2026-11-27 (Customers/CSEs; Schedule theo Job Type; Ticket plan chỉ PM)</span>
+        <span><strong>Cập nhật:</strong> 2026-12-02 (Ticket: Leader = Manager; Customers/CSEs; Schedule theo Job Type)</span>
       </div>
     </header>
 
@@ -174,6 +174,7 @@
       <h2>Vai trò &amp; phân quyền</h2>
       <p>Phân quyền trên workspace <strong>Support</strong> được áp dụng theo <strong>từng phiếu</strong> (Ticket, Service Job, Service Time), không chỉ theo vai trò đăng nhập. Nếu bạn không thấy nút <span class="ui-label">Save</span> hoặc form ở chế độ chỉ đọc, đó là do bạn không có quyền <strong>sửa</strong> phiếu đó — không phải lỗi trình duyệt.</p>
       <p>Các cột dưới đây dùng ký hiệu: <strong>Có</strong> = toàn quyền trên loại phiếu đó; <strong>Chỉ xem</strong> = mở form/danh sách nhưng không lưu; <strong>Có điều kiện</strong> = chỉ khi thỏa điều kiện ghi trong ngoặc.</p>
+      <div class="note"><strong>Ticket — Leader = Manager:</strong> Trên phiếu <strong>Ticket</strong>, <strong>iMED Service Leader</strong> có cùng quyền xem danh sách, tạo, sửa, xóa và import/export dữ liệu như <strong>iMED Service Manager</strong>. Các loại phiếu khác (Service Job, Service Time, Instrument, báo cáo, …) vẫn khác nhau theo bảng dưới.</div>
 
       <h3 id="role-admin">iMED Service Admin — Quản trị vận hành dịch vụ</h3>
       <p>Giống <strong>Service Manager</strong> trên nghiệp vụ Support (Ticket, Service Job, Service Time, Instrument, Task, Maintenance…), nhưng <strong>không</strong> mở <span class="ui-label">Service Job Report</span> / <span class="ui-label">Service Time Report</span>.</p>
@@ -195,7 +196,7 @@
       <h3 id="role-leader">iMED Service Leader — Trưởng nhóm dịch vụ</h3>
       <p>Vai trò triển khai hiện trường và thường được chọn làm <span class="ui-label">Approver</span> trên Ticket. Leader cũng có thể nằm trong <span class="ui-label">CSEs</span> của ticket.</p>
       <ul>
-        <li><strong>Ticket</strong> — <strong>Chỉ xem</strong> ticket mà bạn là <span class="ui-label">Approver</span> <em>hoặc</em> có tên trong <span class="ui-label">CSEs</span>. <strong>Sửa / lưu</strong> ticket chỉ khi bạn là <span class="ui-label">Approver</span> trên ticket đó (thêm/bớt Customers, CSEs, đóng ticket, …). <strong>Không</strong> tạo ticket mới, <strong>không</strong> xóa ticket.</li>
+        <li><strong>Ticket</strong> — Giống <strong>Service Manager</strong>: xem <strong>tất cả</strong>; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> mọi ticket (Customers, Status, Approver, CSEs, <span class="ui-label">Generate Schedule</span>, …). Trường <span class="ui-label">Approver</span> vẫn thường gán Leader — đó là nghiệp vụ duyệt, không giới hạn quyền Ticket.</li>
         <li><strong>Service Job</strong> — Xem <strong>tất cả</strong> job; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> mọi job; đổi <span class="ui-label">Job Status</span> trên bất kỳ job nào.</li>
         <li><strong>Service Time</strong> — Xem <strong>tất cả</strong>; <strong>tạo</strong>, <strong>sửa</strong>, <strong>xóa</strong> mọi bản ghi giờ (kể cả của CSE khác).</li>
         <li><strong>Instrument</strong> — Toàn quyền theo cấu hình dịch vụ (tương tự Manager).</li>
@@ -218,8 +219,8 @@
           <tr>
             <th>Đối tượng</th>
             <th>iMED Service Manager</th>
-            <th>iMED Service Admin</th>
             <th>iMED Service Leader</th>
+            <th>iMED Service Admin</th>
             <th>iMED Service User</th>
           </tr>
         </thead>
@@ -228,14 +229,14 @@
             <td><strong>Ticket</strong> — xem</td>
             <td>Tất cả</td>
             <td>Tất cả</td>
-            <td>Có điều kiện (Approver hoặc trong CSEs)</td>
+            <td>Tất cả</td>
             <td>Có điều kiện (trong CSEs)</td>
           </tr>
           <tr>
             <td><strong>Ticket</strong> — tạo / sửa / xóa</td>
             <td>Có / Có / Có</td>
             <td>Có / Có / Có</td>
-            <td>Không / Có điều kiện (chỉ khi Approver) / Không</td>
+            <td>Có / Có / Có</td>
             <td>Không / Không / Không</td>
           </tr>
           <tr>
@@ -290,14 +291,14 @@
           <tr>
             <td><strong>Service Job &amp; Time Report</strong></td>
             <td>Có</td>
-            <td>Không</td>
             <td>Có</td>
+            <td>Không</td>
             <td>Không</td>
           </tr>
         </tbody>
       </table>
 
-      <div class="note"><strong>Gợi ý quy trình:</strong> Manager tạo Ticket (Customers, Approver, CSEs) và có thể tạo job; Leader thường là Approver — sửa ticket khi cần bổ sung khách hàng/CSE — và quản lý mọi job; User đọc ticket được giao, tạo/sửa job của mình, ghi Service Time.</div>
+      <div class="note"><strong>Gợi ý quy trình:</strong> Manager hoặc Leader tạo Ticket (Customers, Approver, CSEs) và có thể tạo job; Leader thường được chọn làm <span class="ui-label">Approver</span> — và quản lý mọi job; User đọc ticket được giao, tạo/sửa job của mình, ghi Service Time.</div>
     </section>
 
     <section id="field-rules">
@@ -319,7 +320,7 @@
           <tr>
             <td><span class="ui-label">Customers</span></td>
             <td>Ticket</td>
-            <td>Một hoặc nhiều <strong>Customer</strong> (bắt buộc ≥1). Chỉ Manager hoặc Leader (Approver) sửa được ticket.</td>
+            <td>Một hoặc nhiều <strong>Customer</strong> (bắt buộc ≥1). Manager hoặc Leader (toàn quyền Ticket) sửa được danh sách trên ticket.</td>
           </tr>
           <tr>
             <td><span class="ui-label">Customer</span></td>
@@ -343,7 +344,7 @@
 
     <section id="ticket">
       <h2>1. Tạo Ticket</h2>
-      <p><strong>Ai thực hiện:</strong> <strong>iMED Service Manager</strong> — tạo và sửa mọi Ticket. <strong>iMED Service Leader</strong> — chỉ sửa Ticket khi bạn là <span class="ui-label">Approver</span> trên phiếu đó (xem <a href="#roles">phân quyền</a>). <strong>iMED Service User</strong> — không tạo/sửa Ticket.</p>
+      <p><strong>Ai thực hiện:</strong> <strong>iMED Service Manager</strong> và <strong>iMED Service Leader</strong> — tạo, sửa, xóa mọi Ticket (xem <a href="#roles">phân quyền</a>). <strong>iMED Service User</strong> — không tạo/sửa Ticket.</p>
 
       <h3>Bước 1.1 — Mở danh sách Ticket</h3>
       <p>Trên Desk (Ctrl + G), gõ <em>Ticket</em> hoặc mở từ workspace Support. Nhấn <span class="ui-label">+ Add Ticket</span> để tạo mới.</p>
@@ -507,7 +508,7 @@
     <section id="outcome">
       <h2>Kết quả mong đợi</h2>
       <ul>
-        <li>Đúng phân vai: Manager — Ticket + Job; Leader — đọc/sửa Ticket (Approver), Job; User — đọc Ticket, tạo/sửa Job được giao (+ Job Status), ghi Service Time.</li>
+        <li>Đúng phân vai: Manager và Leader — toàn quyền Ticket + Job; User — đọc Ticket được giao, tạo/sửa Job được giao (+ Job Status), ghi Service Time.</li>
         <li>Ticket lưu với Customers (≥1), Status, Approver (Leader/Manager) và ít nhất một CSE (User/Leader).</li>
         <li>Mỗi Service Job chọn đúng một Customer thuộc Ticket; Instrument (nếu có) lọc theo Customer trên job.</li>
         <li>Nhiều Service Job cùng trỏ một Ticket; kỹ sư trên từng job chỉ được chọn trong danh sách CSE của Ticket; Schedule hiển thị đúng nhãn theo Job Type; ràng buộc plan với Ticket chỉ áp dụng <strong>Preventive Maintenance</strong>.</li>
@@ -525,7 +526,7 @@
           <tr>
             <td>Service User cần tạo Ticket</td>
             <td>User không tạo/sửa Ticket</td>
-            <td>Nhờ <strong>Service Manager</strong> (hoặc Leader nếu là Approver) tạo/sửa Ticket và danh sách Customers/CSEs</td>
+            <td>Nhờ <strong>Service Manager</strong> hoặc <strong>Service Leader</strong> tạo/sửa Ticket và danh sách Customers/CSEs</td>
           </tr>
           <tr>
             <td>Service User cần job mới</td>
@@ -565,7 +566,7 @@
           <tr>
             <td>Không lưu PM — Plan ngoài Ticket</td>
             <td>Job <strong>Preventive Maintenance</strong> có Plan ngoài <span class="ui-label">Plan Start/End Date</span> của Ticket</td>
-            <td>Điều chỉnh plan trên job hoặc mở rộng ngày plan trên Ticket (Manager/Approver)</td>
+            <td>Điều chỉnh plan trên job hoặc mở rộng ngày plan trên Ticket (Manager hoặc Leader)</td>
           </tr>
           <tr>
             <td>QC/Update lưu được dù deadline ngoài Ticket</td>
@@ -585,7 +586,7 @@
           <tr>
             <td>Không lưu Service Job — Customer</td>
             <td>Customer không thuộc Ticket</td>
-            <td>Chọn Customer nằm trong <span class="ui-label">Customers</span> của Ticket; hoặc nhờ Manager/Approver bổ sung khách hàng trên Ticket</td>
+            <td>Chọn Customer nằm trong <span class="ui-label">Customers</span> của Ticket; hoặc nhờ Manager hoặc Leader bổ sung khách hàng trên Ticket</td>
           </tr>
         </tbody>
       </table>
