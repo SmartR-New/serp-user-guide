@@ -1,0 +1,58 @@
+{
+  "scenario": "E:\\smartr-workspace\\imed-project\\.cursor\\skills\\serp-create-user-guide\\scripts\\scenarios\\change-password.yaml",
+  "title": "Đổi mật khẩu đăng nhập ERP",
+  "output_dir": "e:\\smartr-workspace\\imed-project\\serp-user-guide\\change-password\\images",
+  "captured": [
+    {
+      "id": "01-home",
+      "file": "01-home.png",
+      "caption": "Sau khi đăng nhập, màn hình Home (Desk)",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": false,
+      "highlight": false
+    },
+    {
+      "id": "02-avatar-menu",
+      "file": "02-avatar-menu.png",
+      "caption": "Nhấn avatar (ảnh đại diện) góc phải trên header — menu tài khoản",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true,
+      "highlight": false
+    },
+    {
+      "id": "03-my-settings",
+      "file": "03-my-settings.png",
+      "caption": "Chọn Thiết lập của tôi trong menu tài khoản",
+      "url": "https://dev-erp.smartr.co/app/user/demo1%40smartr.co",
+      "focus": false,
+      "highlight": false
+    },
+    {
+      "id": "04-settings-tab",
+      "file": "04-settings-tab.png",
+      "caption": "Mở tab Cài đặt trên trang Thiết lập của tôi",
+      "url": "https://dev-erp.smartr.co/app/user/demo1%40smartr.co",
+      "focus": false,
+      "highlight": false
+    },
+    {
+      "id": "05-expand-change-password",
+      "file": "05-expand-change-password.png",
+      "caption": "Mở phần Đổi mật khẩu trên tab Cài đặt",
+      "url": "https://dev-erp.smartr.co/app/user/demo1%40smartr.co",
+      "focus": false,
+      "highlight": false
+    },
+    {
+      "id": "06-new-password",
+      "file": "06-new-password.png",
+      "caption": "Nhập mật khẩu mới và xác nhận, rồi Lưu",
+      "url": "https://dev-erp.smartr.co/app/user/demo1%40smartr.co",
+      "focus": true,
+      "highlight": false
+    }
+  ],
+  "timestamp": "2026-12-02T10:13:36.868Z",
+  "status": "success",
+  "summary": "Captured 6 screenshot(s)"
+}

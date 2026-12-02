@@ -5,6 +5,10 @@
       label: "Chung",
       items: [
         {
+          href: "change-password/index.html",
+          label: "Đổi mật khẩu đăng nhập",
+        },
+        {
           href: "erp-clear-browser-cache/index.html",
           label: "Làm mới trang ERP (tắt cache DevTools)",
         },
@@ -17,7 +21,7 @@
         {
           label: "Đề nghị thanh toán",
           items: [
-            { href: "expense-claim/index.html", label: "Tổng quan (end-to-end)" },
+            { href: "expense-claim/index.html", label: "Sơ đồ quy trình (tổng quan)" },
             { href: "expense-claim-employee/index.html", label: "Nhân viên" },
             { href: "expense-claim-approver/index.html", label: "Người duyệt" },
             { href: "expense-claim-auditor/index.html", label: "Kiểm Toán" },
