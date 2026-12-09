@@ -15,9 +15,10 @@
       "id": "02-new-form",
       "file": "02-new-form.png",
       "caption": "Form mới tab Chung với thanh quy trình iMED",
-      "url": "https://dev-erp.smartr.co/app/expense-claim/new-expense-claim-ogxqtyavmm",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/new-expense-claim-qtqonmheye",
       "focus": false,
-      "highlight": false
+      "highlight": false,
+      "recaptured": "2026-12-09"
     },
     {
       "id": "04-plan",
@@ -34,9 +35,23 @@
       "url": "https://dev-erp.smartr.co/app/expense-claim/new-expense-claim-ogxqtyavmm",
       "focus": true,
       "highlight": false
+    },
+    {
+      "id": "05-actions",
+      "file": "05-actions.png",
+      "caption": "Menu Các thao tác — Submit Actual",
+      "focus": false,
+      "highlight": false
+    },
+    {
+      "id": "06-actual",
+      "file": "06-actual.png",
+      "caption": "Tab Chi phí thực tế khi bước ĐNTT/QTTU đang sáng",
+      "focus": false,
+      "highlight": false
     }
   ],
-  "timestamp": "2026-11-27T03:10:48.659Z",
+  "timestamp": "2026-12-09T08:27:25.580Z",
   "status": "success",
-  "summary": "Captured 4 screenshot(s)"
+  "summary": "Re-captured 02-new-form (2026-12-09); other steps from prior capture"
 }
