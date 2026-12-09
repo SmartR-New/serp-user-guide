@@ -1,0 +1,18 @@
+{
+  "title": "Báo sự cố (Report an issue) — Nhân viên",
+  "environment": "dev-erp.smartr.co",
+  "account": "demo1@smartr.co",
+  "timestamp": "2026-12-09T09:54:21Z",
+  "captured": [
+    { "id": "01-serp-home", "file": "01-serp-home.png", "focus": false },
+    { "id": "02-new-issue-form", "file": "02-new-issue-form.png", "focus": true },
+    { "id": "03-fill-issue", "file": "03-fill-issue.png", "focus": false },
+    {
+      "id": "04-save",
+      "file": "04-save.png",
+      "focus": true,
+      "caption": "Bước 5 — Nhấn Lưu",
+      "recaptured": "2026-12-09T09:54:21Z"
+    }
+  ]
+}

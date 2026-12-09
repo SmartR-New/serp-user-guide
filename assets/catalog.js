@@ -12,6 +12,10 @@
           href: "erp-clear-browser-cache/index.html",
           label: "Làm mới trang ERP (tắt cache DevTools)",
         },
+        {
+          href: "report-issue/index.html",
+          label: "Báo sự cố (Report an issue)",
+        },
       ],
     },
     {
