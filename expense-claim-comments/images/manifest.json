@@ -1,0 +1,26 @@
+{
+  "scenario": "E:\\smartr-workspace\\imed-project\\.cursor\\skills\\serp-create-user-guide\\scripts\\scenarios\\expense-claim-comments-employee-notify.yaml",
+  "title": "Đề nghị thanh toán — Nhận thông báo bình luận (nhân viên)",
+  "output_dir": "e:\\smartr-workspace\\imed-project\\serp-user-guide\\expense-claim-comments\\images",
+  "captured": [
+    {
+      "id": "04-serp-home",
+      "file": "04-serp-home.png",
+      "caption": "SERP home — khối thông báo",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": false,
+      "highlight": false
+    },
+    {
+      "id": "05-notification-bell",
+      "file": "05-notification-bell.png",
+      "caption": "Mở danh sách thông báo (chuông header)",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true,
+      "highlight": false
+    }
+  ],
+  "timestamp": "2026-12-09T04:24:14.537Z",
+  "status": "success",
+  "summary": "Captured 2 screenshot(s)"
+}

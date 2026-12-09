@@ -28,6 +28,10 @@
             { href: "expense-claim-controller/index.html", label: "Kiểm Soát Trưởng" },
             { href: "expense-claim-advance-payment/index.html", label: "Chi đề nghị tạm ứng" },
             { href: "expense-claim-payment/index.html", label: "Quyết toán sau duyệt" },
+            {
+              href: "expense-claim-comments/index.html",
+              label: "Bình luận & thông báo",
+            },
           ],
         },
       ],

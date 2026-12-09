@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đề nghị thanh toán — Bình luận &amp; thông báo | iMED ERP</title>
+    <meta
+      name="description"
+      content="Cách bình luận trên phiếu đề nghị thanh toán, nhắc @ người dùng và nhận thông báo trên SERP home / chuông header."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,420;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/guide.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <div class="page">
+        <header class="page-header">
+          <a class="back" href="../index.html">← Tài liệu hướng dẫn iMED ERP</a>
+          <h1>Đề nghị thanh toán — Bình luận &amp; thông báo</h1>
+          <div class="meta">
+            <span
+              ><strong>Dành cho:</strong> Nhân viên, người duyệt, Kiểm toán,
+              Kiểm soát</span
+            >
+            <span><strong>Môi trường:</strong> dev-erp.smartr.co</span>
+            <span><strong>Cập nhật:</strong> 2026-12-09</span>
+          </div>
+        </header>
+
+        <aside class="on-this-page">
+          <p>Trên trang này</p>
+          <nav aria-label="Trên trang này">
+            <a href="#purpose">Mục đích</a>
+            <a href="#where">Vị trí bình luận</a>
+            <a href="#write">Gửi bình luận</a>
+            <a href="#mention">Nhắc @ người dùng</a>
+            <a href="#notify">Ai nhận thông báo</a>
+            <a href="#read">Xem thông báo</a>
+            <a href="#notes">Lưu ý</a>
+            <a href="#troubleshoot">Xử lý nhanh</a>
+          </nav>
+        </aside>
+
+        <div class="content">
+          <section id="purpose">
+            <h2>Mục đích</h2>
+            <p>
+              Dùng <strong>bình luận</strong> ở cuối phiếu
+              <span class="ui-label">Đề nghị thanh toán</span> để trao đổi nhanh
+              với nhân viên, người duyệt hoặc bộ phận kế toán — không cần gọi
+              điện hay email riêng. Hệ thống gửi
+              <strong>thông báo trong ERP</strong> khi có bình luận mới hoặc khi
+              có người được nhắc <span class="ui-label">@</span>.
+            </p>
+          </section>
+
+          <section id="where">
+            <h2>Vị trí bình luận</h2>
+            <h3>Bước 1: Mở danh sách phiếu</h3>
+            <p>
+              Vào <span class="ui-label">nhân sự</span> →
+              <span class="ui-label">Đề nghị thanh toán</span>. Chọn phiếu bạn
+              được phép xem (theo vai trò).
+            </p>
+            <figure>
+              <img
+                src="images/01-open-list.png"
+                alt="Báo cáo danh sách đề nghị thanh toán"
+              />
+              <figcaption>
+                Bước 1 — Danh sách / báo cáo đề nghị thanh toán
+              </figcaption>
+            </figure>
+            <h3>Bước 2: Cuộn tới cuối phiếu</h3>
+            <p>
+              Trên form chi tiết, kéo xuống <strong>cuối trang</strong>: bạn sẽ
+              thấy ô <span class="ui-label">Bình luận</span>.
+            </p>
+            <figure>
+              <img
+                src="images/03-timeline-footer.png"
+                alt="Cuối phiếu đề nghị thanh toán với dòng thời gian và ô bình luận"
+              />
+              <figcaption>
+                Bước 2 — Dòng thời gian và khu vực bình luận
+              </figcaption>
+            </figure>
+          </section>
+
+          <section id="write">
+            <h2>Gửi bình luận</h2>
+            <h3>Bước 3: Nhập và gửi</h3>
+            <p>
+              Nhấn vào ô bình luận, nhập nội dung. Nhấn
+              <span class="ui-label">Bình luận</span> để đăng.
+            </p>
+            <figure class="figure-focus">
+              <img
+                src="images/04-comment-focus.png"
+                alt="Ô nhập bình luận được chọn ở cuối phiếu"
+              />
+              <figcaption>Bước 3 — Ô bình luận</figcaption>
+            </figure>
+            <p>
+              Bình luận hiển thị ngay trên dòng thời gian; mọi người có quyền
+              xem phiếu đều đọc được nội dung.
+            </p>
+          </section>
+
+          <section id="mention">
+            <h2>Nhắc @ người dùng</h2>
+            <p>
+              Trong ô bình luận, gõ <span class="ui-label">@</span> rồi chọn tên
+              người dùng trong danh sách. Họ nhận thông báo loại
+              <strong>mention</strong> (nhắc trực tiếp trong bình luận).
+            </p>
+            <div class="note">
+              <strong>Gợi ý:</strong> Chỉ nhắc @ khi cần một người cụ thể xử lý;
+              tránh nhắc cả nhóm nếu không cần thiết.
+            </div>
+          </section>
+
+          <section id="notify">
+            <h2>Ai nhận thông báo</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Tình huống</th>
+                  <th>Ai nhận thông báo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Có bình luận mới trên phiếu</td>
+                  <td>
+                    <strong>Nhân viên trên phiếu</strong> — người tạo / chủ
+                    phiếu đề nghị thanh toán
+                  </td>
+                </tr>
+                <tr>
+                  <td>Bình luận có @ nhắc người dùng</td>
+                  <td>Người dùng được nhắc</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <footer>
+            Updated: 2026-12-09 · Captured: 2026-12-09 · Environment:
+            dev-erp.smartr.co · Viewport: 1440×900 · Role: Employee
+            (demo1@smartr.co)
+          </footer>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/catalog.js"></script>
+  </body>
+</html>
+
