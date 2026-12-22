@@ -16,6 +16,10 @@
           href: "report-issue/index.html",
           label: "Báo sự cố (Report an issue)",
         },
+        {
+          href: "blog-post/index.html",
+          label: "Tạo Bài Blog mới",
+        },
       ],
     },
     {

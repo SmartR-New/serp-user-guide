@@ -1,0 +1,113 @@
+{
+  "feature": "blog-post",
+  "user": "demo11@smartr.co",
+  "lang": "vi",
+  "captured": [
+    {
+      "id": "01-search-bar",
+      "file": "01-search-bar.png",
+      "caption": "Tìm Bài Blog trên thanh tìm kiếm",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true
+    },
+    {
+      "id": "02-open-list",
+      "file": "02-open-list.png",
+      "caption": "Danh sách Bài Blog",
+      "url": "https://dev-erp.smartr.co/app/blog-post",
+      "focus": false
+    },
+    {
+      "id": "03-add-button",
+      "file": "03-add-button.png",
+      "caption": "Nhấn Thêm Bài Blog",
+      "url": "https://dev-erp.smartr.co/app/blog-post",
+      "focus": true
+    },
+    {
+      "id": "04-new-form",
+      "file": "04-new-form.png",
+      "caption": "Form Bài Blog mới",
+      "url": "https://dev-erp.smartr.co/app/blog-post/new-blog-post-mluyqsqqkc",
+      "focus": false
+    },
+    {
+      "id": "05-fill-form",
+      "file": "05-fill-form.png",
+      "caption": "Nhập tiêu đề, mục, blogger và giới thiệu",
+      "url": "https://dev-erp.smartr.co/app/blog-post/new-blog-post-fdcmyqdizf",
+      "focus": false
+    },
+    {
+      "id": "05-content-type",
+      "file": "05-content-type.png",
+      "caption": "Chọn Rich Text trong Loại nội dung",
+      "url": "https://dev-erp.smartr.co/app/blog-post/new-blog-post-fdcmyqdizf",
+      "focus": true
+    },
+    {
+      "id": "05-rich-text",
+      "file": "05-rich-text.png",
+      "caption": "Viết nội dung bằng Rich Text",
+      "url": "https://dev-erp.smartr.co/app/blog-post/new-blog-post-fdcmyqdizf",
+      "focus": false
+    },
+    {
+      "id": "05-image-button",
+      "file": "05-image-button.png",
+      "caption": "Nhấn biểu tượng ảnh để chèn hình",
+      "url": "https://dev-erp.smartr.co/app/blog-post/new-blog-post-fdcmyqdizf",
+      "focus": true
+    },
+    {
+      "id": "05-image-inserted",
+      "file": "05-image-inserted.png",
+      "caption": "Ảnh đã hiện trong bài",
+      "url": "https://dev-erp.smartr.co/app/blog-post/new-blog-post-fdcmyqdizf",
+      "focus": false
+    },
+    {
+      "id": "06-save",
+      "file": "06-save.png",
+      "caption": "Nhấn Lưu",
+      "url": "https://dev-erp.smartr.co/app/blog-post/new-blog-post-fdcmyqdizf",
+      "focus": true
+    },
+    {
+      "id": "07-saved",
+      "file": "07-saved.png",
+      "caption": "Bài Blog đã lưu",
+      "url": "https://dev-erp.smartr.co/app/blog-post/thông-báo-mẫu-hướng-dẫn",
+      "focus": false
+    },
+    {
+      "id": "08-publish",
+      "file": "08-publish.png",
+      "caption": "Nhấn Công bố",
+      "url": "https://dev-erp.smartr.co/app/blog-post/thông-báo-mẫu-hướng-dẫn",
+      "focus": true
+    },
+    {
+      "id": "09-published",
+      "file": "09-published.png",
+      "caption": "Bài Blog đã công bố",
+      "url": "https://dev-erp.smartr.co/app/blog-post/thông-báo-mẫu-hướng-dẫn",
+      "focus": false
+    },
+    {
+      "id": "09-homepage",
+      "file": "09-homepage.png",
+      "caption": "Xem bài trên Trang Chủ",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true
+    },
+    {
+      "id": "09-read-post",
+      "file": "09-read-post.png",
+      "caption": "Bài mở từ Đọc bài",
+      "url": "https://dev-erp.smartr.co/blog/test/thông-báo-mẫu-hướng-dẫn",
+      "focus": false
+    }
+  ],
+  "timestamp": "2026-12-22T03:50:00.000Z"
+}

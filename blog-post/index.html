@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tạo Bài Blog mới | iMED ERP</title>
+    <meta
+      name="description"
+      content="Tìm Bài Blog trên thanh tìm kiếm, tạo bài mới bằng Rich Text, chèn ảnh, lưu và công bố trên iMED ERP."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,420;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/guide.css" />
+    <style>
+      figure.figure-focus img {
+        box-shadow: 0 0 0 2px #e53935, 0 8px 24px rgba(15, 23, 42, 0.15);
+      }
+      figure.figure-focus figcaption::before {
+        content: "Focus · ";
+        color: #e53935;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <div class="page">
+        <header class="page-header">
+          <a class="back" href="../index.html">← Tài liệu hướng dẫn iMED ERP</a>
+          <h1>Tạo Bài Blog mới</h1>
+          <div class="meta">
+            <span><strong>Dành cho:</strong> Người được cấp quyền tạo Bài Blog</span>
+            <span><strong>Môi trường:</strong> dev-erp.smartr.co</span>
+            <span><strong>Cập nhật:</strong> 2026-12-22</span>
+          </div>
+        </header>
+        <aside class="on-this-page">
+          <p>Trên trang này</p>
+          <nav>
+            <a href="#purpose">Mục đích</a>
+            <a href="#prerequisites">Trước khi bắt đầu</a>
+            <a href="#steps">Các bước</a>
+            <a href="#outcome">Kết quả</a>
+            <a href="#trouble">Xử lý sự cố</a>
+          </nav>
+        </aside>
+        <div class="content">
+          <section id="purpose">
+            <h2>Mục đích</h2>
+            <p>
+              Dùng <span class="ui-label">Bài Blog</span> để đăng thông báo hoặc bài viết.
+              Bài đã <span class="ui-label">Công bố</span> có thể hiện trên trang chủ và trên website.
+            </p>
+          </section>
+
+          <section id="prerequisites">
+            <h2>Trước khi bắt đầu</h2>
+            <ul>
+              <li>Bạn đã đăng nhập ERP.</li>
+              <li>Tài khoản của bạn được phép tạo <span class="ui-label">Bài Blog</span>. Nhân viên chỉ đọc thì không thấy nút thêm.</li>
+              <li>Đã có sẵn <span class="ui-label">Mục Blog</span> và <span class="ui-label">Blogger</span>. Hai ô này bắt buộc.</li>
+              <li>Ảnh trong bài này chụp khi ngôn ngữ tài khoản là <span class="ui-label">Việt</span>.</li>
+            </ul>
+          </section>
+
+          <section id="steps">
+            <h2>Các bước</h2>
+
+            <h3>Bước 1: Tìm trên thanh tìm kiếm</h3>
+            <p>
+              Trên thanh trên cùng, nhấn ô
+              <span class="ui-label">Tìm kiếm hoặc nhập lệnh (Ctrl + G)</span>.
+              Gõ <span class="ui-label">Bài Blog</span>.
+            </p>
+            <figure class="figure-focus">
+              <img
+                src="images/01-search-bar.png"
+                alt="Thanh tìm kiếm với kết quả Bài Blog Danh sách"
+              />
+              <figcaption>Bước 1 — Tìm Bài Blog trên thanh tìm kiếm</figcaption>
+            </figure>
+
+            <h3>Bước 2: Mở danh sách</h3>
+            <p>
+              Trong kết quả, chọn <span class="ui-label">Bài Blog Danh sách</span>.
+              Danh sách hiện các bài đã có, cột <span class="ui-label">Trạng thái</span> cho biết bài đã công bố hay chưa.
+            </p>
+            <figure>
+              <img
+                src="images/02-open-list.png"
+                alt="Danh sách Bài Blog"
+              />
+              <figcaption>Bước 2 — Danh sách Bài Blog</figcaption>
+            </figure>
+
+            <h3>Bước 3: Thêm bài mới</h3>
+            <p>Nhấn <span class="ui-label">Thêm Bài Blog</span> ở góc phải.</p>
+            <figure class="figure-focus">
+              <img
+                src="images/03-add-button.png"
+                alt="Nút Thêm Bài Blog trên danh sách"
+              />
+              <figcaption>Bước 3 — Thêm Bài Blog</figcaption>
+            </figure>
+
+            <h3>Bước 4: Mở form mới</h3>
+            <p>
+              Form <span class="ui-label">Mới Bài Blog</span> mở với nhãn
+              <span class="ui-label">Chưa lưu</span>.
+              Các ô có dấu sao là bắt buộc.
+            </p>
+            <figure>
+              <img
+                src="images/04-new-form.png"
+                alt="Form Bài Blog mới chưa lưu"
+              />
+              <figcaption>Bước 4 — Form mới</figcaption>
+            </figure>
+
+            <h3>Bước 5: Nhập nội dung</h3>
+            <p>Điền các ô sau:</p>
+            <ul>
+              <li><span class="ui-label">Tiêu đề</span> — bắt buộc</li>
+              <li><span class="ui-label">Mục Blog</span> — chọn mục đã có</li>
+              <li><span class="ui-label">Blogger</span> — chọn người viết đã có</li>
+              <li><span class="ui-label">Giới thiệu Blog</span> — đoạn ngắn, tối đa 200 ký tự</li>
+            </ul>
+            <p>
+              <span class="ui-label">Tuyến đường</span> được tạo từ tiêu đề.
+              Để trống <span class="ui-label">Được công bố trên</span> nếu chưa cần ngày đăng.
+            </p>
+            <figure>
+              <img
+                src="images/05-fill-form.png"
+                alt="Form đã nhập tiêu đề, mục blog, blogger và giới thiệu"
+              />
+              <figcaption>Bước 5 — Tiêu đề, mục, blogger và giới thiệu</figcaption>
+            </figure>
+            <p>
+              Form mở với <span class="ui-label">Loại nội dung</span> là
+              <span class="ui-label">Markdown</span>.
+              Mở ô này và chọn <span class="ui-label">Rich Text</span>.
+            </p>
+            <figure class="figure-focus">
+              <img
+                src="images/05-content-type.png"
+                alt="Ô Loại nội dung đang được chọn trên form Bài Blog"
+              />
+              <figcaption>Bước 5 — Chọn Rich Text trong Loại nội dung</figcaption>
+            </figure>
+            <p>
+              Sau khi chọn <span class="ui-label">Rich Text</span>, ô nội dung hiện nhãn
+              <span class="ui-label">Lọc nội dung</span> cùng thanh công cụ soạn thảo.
+              Nhấn vào vùng soạn thảo rồi gõ nội dung bài.
+              Dùng <span class="ui-label">B</span> để in đậm,
+              <span class="ui-label">I</span> để in nghiêng,
+              và <span class="ui-label">U</span> để gạch chân.
+            </p>
+            <figure>
+              <img
+                src="images/05-rich-text.png"
+                alt="Trình soạn thảo Rich Text với nội dung bài mẫu"
+              />
+              <figcaption>Bước 5 — Viết nội dung bằng Rich Text</figcaption>
+            </figure>
+            <p>
+              Để chèn ảnh, nhấn vào vị trí muốn đặt ảnh trong bài.
+              Nhấn biểu tượng ảnh trên thanh công cụ, rồi chọn tệp ảnh trên máy tính.
+              Ảnh hiện ngay trong vùng soạn thảo.
+            </p>
+            <figure class="figure-focus">
+              <img
+                src="images/05-image-button.png"
+                alt="Biểu tượng ảnh trên thanh công cụ Rich Text"
+              />
+              <figcaption>Bước 5 — Nhấn biểu tượng ảnh để chèn hình</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="images/05-image-inserted.png"
+                alt="Ảnh đã được chèn vào nội dung Rich Text"
+              />
+              <figcaption>Bước 5 — Ảnh đã hiện trong bài</figcaption>
+            </figure>
+            <div class="note">
+              <strong>Tùy chọn:</strong>
+              <span class="ui-label">Đặc sắc</span> đánh dấu bài nổi bật.
+              <span class="ui-label">Tắt nhận xét</span> và <span class="ui-label">Tắt lượt thích</span> nếu không muốn người đọc bình luận hoặc thích bài.
+            </div>
+
+            <h3>Bước 6: Lưu</h3>
+            <p>Nhấn <span class="ui-label">Lưu</span>.</p>
+            <figure class="figure-focus">
+              <img src="images/06-save.png" alt="Nút Lưu trên form Bài Blog" />
+              <figcaption>Bước 6 — Nhấn Lưu</figcaption>
+            </figure>
+
+            <h3>Bước 7: Kiểm tra bài đã lưu</h3>
+            <p>
+              Hệ thống báo <span class="ui-label">Lưu</span>.
+              Tiêu đề form đổi thành tên bài.
+              Trạng thái vẫn là <span class="ui-label">Không đăng</span> cho đến khi bạn công bố.
+            </p>
+            <figure>
+              <img
+                src="images/07-saved.png"
+                alt="Bài Blog đã lưu, trạng thái Không đăng"
+              />
+              <figcaption>Bước 7 — Bài đã lưu, chưa công bố</figcaption>
+            </figure>
+
+            <h3>Bước 8: Công bố</h3>
+            <p>
+              Nhấn <span class="ui-label">Công bố</span> khi bài đã sẵn sàng cho người đọc.
+            </p>
+            <figure class="figure-focus">
+              <img
+                src="images/08-publish.png"
+                alt="Nút Công bố trên bài đã lưu"
+              />
+              <figcaption>Bước 8 — Nhấn Công bố</figcaption>
+            </figure>
+
+            <h3>Bước 9: Xem bài đã công bố</h3>
+            <p>
+              Trạng thái đổi thành <span class="ui-label">Công bố</span>.
+              Nút đổi thành <span class="ui-label">Hủy xuất bản</span>.
+              Liên kết <span class="ui-label">Xem trên Website</span> mở bài trên website.
+              <span class="ui-label">Được công bố trên</span> nhận ngày công bố.
+            </p>
+            <figure>
+              <img
+                src="images/09-published.png"
+                alt="Bài Blog đã công bố với liên kết Xem trên Website"
+              />
+              <figcaption>Bước 9 — Bài đã công bố</figcaption>
+            </figure>
+            <p>
+              Mở <span class="ui-label">Trang Chủ</span>.
+              Cuộn tới thẻ <span class="ui-label">Thông báo nội bộ</span>.
+              Bài đã công bố hiện trong thẻ này.
+              Nhấn <span class="ui-label">Đọc bài</span> để mở bài.
+              Nhấn <span class="ui-label">Xem tất cả</span> nếu cần xem danh sách bài đã công bố.
+            </p>
+            <figure class="figure-focus">
+              <img
+                src="images/09-homepage.png"
+                alt="Thẻ Thông báo nội bộ trên Trang Chủ với bài vừa công bố"
+              />
+              <figcaption>Bước 9 — Xem bài trên Trang Chủ</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="images/09-read-post.png"
+                alt="Bài Blog đã mở sau khi nhấn Đọc bài"
+              />
+              <figcaption>Bước 9 — Bài mở từ Đọc bài</figcaption>
+            </figure>
+          </section>
+
+          <section id="outcome">
+            <h2>Kết quả mong đợi</h2>
+            <ul>
+              <li>Bài có trong danh sách <span class="ui-label">Bài Blog</span>.</li>
+              <li>Sau khi lưu, bài ở trạng thái <span class="ui-label">Không đăng</span>.</li>
+              <li>Sau khi công bố, trạng thái là <span class="ui-label">Công bố</span> và mở được bằng <span class="ui-label">Xem trên Website</span>.</li>
+              <li>Bài đã công bố hiện trên <span class="ui-label">Trang Chủ</span> trong thẻ <span class="ui-label">Thông báo nội bộ</span>.</li>
+            </ul>
+          </section>
+
+          <section id="trouble">
+            <h2>Xử lý sự cố thường gặp</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Triệu chứng</th>
+                  <th>Nguyên nhân có thể</th>
+                  <th>Cách xử lý</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Không thấy <span class="ui-label">Thêm Bài Blog</span></td>
+                  <td>Tài khoản chỉ được đọc</td>
+                  <td>Nhờ quản trị cấp quyền tạo Bài Blog</td>
+                </tr>
+                <tr>
+                  <td>Không lưu được</td>
+                  <td>Thiếu <span class="ui-label">Tiêu đề</span>, <span class="ui-label">Mục Blog</span> hoặc <span class="ui-label">Blogger</span></td>
+                  <td>Điền đủ ba ô bắt buộc rồi lưu lại</td>
+                </tr>
+                <tr>
+                  <td>Không chọn được mục hoặc blogger</td>
+                  <td>Chưa có <span class="ui-label">Mục Blog</span> hoặc <span class="ui-label">Blogger</span></td>
+                  <td>Nhờ người quản trị tạo mục và blogger trước</td>
+                </tr>
+                <tr>
+                  <td>Bài không hiện trên website</td>
+                  <td>Bài mới lưu, trạng thái còn <span class="ui-label">Không đăng</span></td>
+                  <td>Mở bài và nhấn <span class="ui-label">Công bố</span></td>
+                </tr>
+                <tr>
+                  <td>Bài không hiện trên <span class="ui-label">Trang Chủ</span></td>
+                  <td>Bài chưa công bố, hoặc thẻ <span class="ui-label">Thông báo nội bộ</span> đang hiện các bài mới hơn</td>
+                  <td>Nhấn <span class="ui-label">Công bố</span>, rồi mở <span class="ui-label">Trang Chủ</span>. Nhấn <span class="ui-label">Xem tất cả</span> để mở danh sách bài đã công bố</td>
+                </tr>
+                <tr>
+                  <td>Không thấy thanh công cụ soạn thảo hoặc biểu tượng ảnh</td>
+                  <td><span class="ui-label">Loại nội dung</span> vẫn là <span class="ui-label">Markdown</span></td>
+                  <td>Chọn <span class="ui-label">Rich Text</span> rồi viết trong <span class="ui-label">Lọc nội dung</span></td>
+                </tr>
+                <tr>
+                  <td>Ảnh không hiện trong bài</td>
+                  <td>Chưa chọn tệp ảnh sau khi nhấn biểu tượng ảnh</td>
+                  <td>Nhấn lại biểu tượng ảnh, chọn tệp PNG, JPG, GIF hoặc WEBP</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <footer>
+            Captured: 2026-12-22 · Environment: dev-erp.smartr.co · Viewport: 1440×900 · Language: Việt · Role: Super Admin (demo11@smartr.co)
+          </footer>
+        </div>
+      </div>
+    </div>
+    <script src="../assets/catalog.js"></script>
+  </body>
+</html>
