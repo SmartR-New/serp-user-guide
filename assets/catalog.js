@@ -40,6 +40,7 @@
               href: "expense-claim-comments/index.html",
               label: "Bình luận & thông báo",
             },
+            { href: "expense-claim-faq/index.html", label: "Những câu hỏi thường gặp" },
           ],
         },
       ],

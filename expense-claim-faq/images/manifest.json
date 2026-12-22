@@ -1,0 +1,113 @@
+{
+  "feature": "expense-claim-faq",
+  "user": "demo1@smartr.co",
+  "lang": "vi",
+  "captured": [
+    {
+      "id": "01-notifications",
+      "file": "01-notifications.png",
+      "caption": "Khung Thông báo trên Trang Chủ",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true
+    },
+    {
+      "id": "02-docs-shortcut",
+      "file": "02-docs-shortcut.png",
+      "caption": "Nhấn Mở tại Tài liệu hướng dẫn",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true
+    },
+    {
+      "id": "03-support-shortcut",
+      "file": "03-support-shortcut.png",
+      "caption": "Nhấn Mở tại Hỗ trợ hệ thống ERP",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true
+    },
+    {
+      "id": "04-settings-menu",
+      "file": "04-settings-menu.png",
+      "caption": "Mở Thiết lập của tôi từ avatar",
+      "url": "https://dev-erp.smartr.co/app/serp-home",
+      "focus": true
+    },
+    {
+      "id": "05-signature",
+      "file": "05-signature.png",
+      "caption": "Cập nhật chữ ký trong Thiết lập của tôi",
+      "url": "https://dev-erp.smartr.co/app/user/demo1@smartr.co",
+      "focus": true
+    },
+    {
+      "id": "06-approver",
+      "file": "06-approver.png",
+      "caption": "Người phê duyệt chi phí trên phiếu",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00043",
+      "focus": true
+    },
+    {
+      "id": "07-cost-center",
+      "file": "07-cost-center.png",
+      "caption": "Chọn Khoa-Phòng để liên kết Bộ phận chi phí và người duyệt",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/new-expense-claim-egdjtjgthy",
+      "focus": true
+    },
+    {
+      "id": "08-claim-note",
+      "file": "08-claim-note.png",
+      "caption": "Ghi chú trên tab Chung được in trên biểu mẫu",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00043",
+      "focus": true
+    },
+    {
+      "id": "09-plan-details",
+      "file": "09-plan-details.png",
+      "caption": "Chi tiết kế hoạch chỉ dùng nội bộ",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00043",
+      "focus": true
+    },
+    {
+      "id": "10-row-pencil",
+      "file": "10-row-pencil.png",
+      "caption": "Nhấn cây bút để mở dòng chi phí",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00050",
+      "focus": true
+    },
+    {
+      "id": "11-row-edit",
+      "file": "11-row-edit.png",
+      "caption": "Điền Mô tả và Đính kèm trên dòng chi phí",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00050",
+      "focus": true
+    },
+    {
+      "id": "11-row-attach",
+      "file": "11-row-attach.png",
+      "caption": "Đính kèm tệp đúng cho từng dòng",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00050",
+      "focus": true
+    },
+    {
+      "id": "12-extra-attach",
+      "file": "12-extra-attach.png",
+      "caption": "Thêm tệp còn lại ở Tệp đính kèm bổ sung",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00050",
+      "focus": true
+    },
+    {
+      "id": "14-comments",
+      "file": "14-comments.png",
+      "caption": "Trao đổi bằng Bình luận, gõ @ để nhắc người nhận",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00050",
+      "focus": true
+    },
+    {
+      "id": "15-rejected",
+      "file": "15-rejected.png",
+      "caption": "Lý do từ chối hiện ở Hoạt động cuối phiếu",
+      "url": "https://dev-erp.smartr.co/app/expense-claim/HR-EXP-2026-00015",
+      "focus": true
+    }
+  ],
+  "timestamp": "2026-12-22T09:50:00.000Z"
+}
