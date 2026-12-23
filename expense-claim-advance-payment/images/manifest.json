@@ -1,25 +1,29 @@
 {
-  "title": "Chi đề nghị tạm ứng",
-  "claim": "HR-EXP-2026-00050",
-  "payment_entry": "ACC-PAY-2026-00042",
-  "roles": {
-    "financial_analyst": "demo12@smartr.co"
-  },
-  "captured": [
-    {
-      "id": "03-advance-task",
-      "file": "03-advance-task.png",
-      "user": "demo12@smartr.co",
-      "source": "task_list",
-      "caption": "Công việc (Task) — chi tạm ứng"
-    },
-    {
-      "id": "04-payment-entry",
-      "file": "04-payment-entry.png",
-      "user": "demo12@smartr.co",
-      "caption": "Chứng từ chi bản nháp"
-    }
-  ],
-  "timestamp": "2026-11-27T07:30:29.726Z",
-  "status": "success"
+    "feature":  "expense-claim-advance-payment",
+    "captured_at":  "2026-12-23",
+    "viewport":  "1440x900",
+    "zoom":  1.25,
+    "language":  "Việt",
+    "captured":  [
+                     {
+                         "id":  "02-controller-review",
+                         "file":  "02-controller-review.png",
+                         "zoom":  1.25
+                     },
+                     {
+                         "id":  "02-approve-advance-menu",
+                         "file":  "02-approve-advance-menu.png",
+                         "zoom":  1.25
+                     },
+                     {
+                         "id":  "03-advance-task",
+                         "file":  "03-advance-task.png",
+                         "zoom":  1.25
+                     },
+                     {
+                         "id":  "04-payment-entry",
+                         "file":  "04-payment-entry.png",
+                         "zoom":  1.25
+                     }
+                 ]
 }

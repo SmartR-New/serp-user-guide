@@ -1,24 +1,24 @@
 {
-  "title": "Quyết toán sau duyệt",
-  "claim": "HR-EXP-2026-00036",
-  "payment_entry": "ACC-PAY-2026-00031",
-  "captured": [
-    {
-      "id": "01-settlement-panel",
-      "file": "01-settlement-panel.png",
-      "user": "demo4@smartr.co"
-    },
-    {
-      "id": "02-settlement-table",
-      "file": "02-settlement-table.png",
-      "user": "demo4@smartr.co"
-    },
-    {
-      "id": "03-payment-entry-form",
-      "file": "03-payment-entry-form.png",
-      "user": "demo12@smartr.co"
-    }
-  ],
-  "timestamp": "2026-11-27T07:34:46.778Z",
-  "status": "success"
+    "feature":  "expense-claim-payment",
+    "captured_at":  "2026-12-23",
+    "viewport":  "1440x900",
+    "zoom":  1.25,
+    "language":  "Việt",
+    "captured":  [
+                     {
+                         "id":  "01-settlement-panel",
+                         "file":  "01-settlement-panel.png",
+                         "zoom":  1.25
+                     },
+                     {
+                         "id":  "02-settlement-table",
+                         "file":  "02-settlement-table.png",
+                         "zoom":  1.25
+                     },
+                     {
+                         "id":  "03-payment-entry-form",
+                         "file":  "03-payment-entry-form.png",
+                         "zoom":  1.25
+                     }
+                 ]
 }
